@@ -16,7 +16,7 @@ int main()
     double z2;            // результат обчислення 2-го виразу
 
     cout << "alpha (gradus) = "; cin >> alpha; // запитуємо у користувача значення кута альфа
-    cout << "beta (gradus) = ";  cin >> beta; // запитуємо у користувача значення кута бета
+    cout << "beta  = ";  cin >> beta; // запитуємо у користувача значення кута бета
 
     // обчислення
     z1 = (sin(alpha) + cos(2 * beta - alpha)) / (cos(alpha) - sin(2 * beta - alpha));
